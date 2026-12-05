@@ -86,15 +86,6 @@ O script também popula categorias e vários produtos de exemplo (Intel i9, Ryze
 3. Colocar os arquivos do projeto em um servidor web com suporte a PHP (Apache, Nginx+PHP-FPM, XAMPP, etc.).[^4][^5][^3]
 4. Acessar `index.php` no navegador para utilizar o sistema.[^4]
 
-## Segurança
-
-O endpoint `orders.php` contém uma vulnerabilidade proposital (sem checagem de autenticação e de propriedade do pedido), permitindo acesso indevido a pedidos via manipulação de ID (*IDOR*).[^8]
-
-Para uso real em produção, é necessário:
-
-- Garantir que apenas usuários autenticados acessem detalhes de pedidos.[^1][^8]
-- Filtrar pedidos por `order_id` **e** `user_id` do usuário logado na consulta SQL.[^8][^9]
-
 
 ## Licença
 
